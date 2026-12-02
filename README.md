@@ -1,6 +1,6 @@
 <div align="center">
 
-![SHUXIN.OS — Shuxin Tan | AI · Backend · Infrastructure](./assets/shuxin-banner.svg)
+![SHUXIN.OS — Shuxin Tan | AI · Backend · Infrastructure](SHUXIN-OS-v2/assets/shuxin-banner.svg)
 
 **Software Engineer | AI · Backend · Infrastructure**
 
