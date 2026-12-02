@@ -1,16 +1,14 @@
 <div align="center">
 
-![SHUXIN.OS — Shuxin Tan | AI · Backend · Infrastructure](assets/shuxin-banner.svg)
-
-**Software Engineer | AI · Backend · Infrastructure**
+![SHUXIN.OS — Shuxin Tan | AI · Backend · Infrastructure](./assets/shuxin-banner.svg)
 
 </div>
 
-## `> whoami`
+## About
 
 Software engineer with a foundation in systems programming, full-stack integration and applied AI. Interested in building intelligent, reliable and secure software systems.
 
-## `> cat flagship_project.md`
+## Featured project
 
 ### [Camaraderie — ft_transcendence](https://github.com/zaperfish/ft_transcendence)
 
@@ -24,20 +22,19 @@ A containerized community event platform with secure authentication, event-scope
 
 [Explore the architecture and individual contributions](https://github.com/zaperfish/ft_transcendence#individual-contributions)
 
-## `> ls research_and_experiments/`
+## Research & experiments
 
-| Project | Focus |
-| --- | --- |
-| [EraseProof](https://github.com/clairelovesadventure/EraseProof) | Security research MVP investigating deleted-record resurrection during backup restoration, with independent verification and policy-based restore validation. |
-| [Battle of Tech Schools](https://github.com/Kopfdreher/Battle-Of-Tech-Schools) | Collaborative hackathon prototype integrating Next.js, Supabase, Prisma and n8n evaluation workflows. |
+**[EraseProof](https://github.com/clairelovesadventure/EraseProof)** — Research MVP investigating deleted-record resurrection during backup restoration, with independent verification and policy-based restore validation. Not a production erasure guarantee.
 
-## `> tree systems/`
+**[Battle of Tech Schools](https://github.com/Kopfdreher/Battle-Of-Tech-Schools)** — Collaborative hackathon prototype integrating Next.js, Supabase, Prisma and n8n evaluation workflows.
+
+## Systems engineering
 
 - [ft_irc](https://github.com/tsilva42/ft_irc) — C++ IRC server, non-blocking socket I/O and protocol parsing.
 - [minishell](https://github.com/clairelovesadventure/minishell) — Unix shell implementation in C.
 - [cub3D](https://github.com/giuliagalizoni/cub3d) — C raycasting engine and real-time rendering.
 
-## `> ls tech_stack/`
+## Technical toolkit
 
 | Area | Technologies & concepts |
 | --- | --- |
@@ -50,13 +47,13 @@ A containerized community event platform with secure authentication, event-scope
 
 *Includes technologies encountered in collaborative projects, research and coursework.*
 
-## `> cat experience.log`
+## Experience
 
 - **AI:** Coding assistant evaluation, code quality review and RLHF feedback.
 - **Engineering:** Project-based software engineering at 42 Berlin.
 - **Research:** Applied deep learning and quantitative analysis.
 
-## `> ./connect.sh`
+## Connect
 
 [LinkedIn](https://www.linkedin.com/in/shuxin-tan-8372b8310) · [GitHub](https://github.com/clairelovesadventure)
 
@@ -64,8 +61,6 @@ A containerized community event platform with secure authentication, event-scope
 
 <div align="center">
 
-`Always learning. Always building.`
-
-`[ SYSTEM ONLINE ]`
+*Always learning. Always building.*
 
 </div>
