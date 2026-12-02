@@ -1,12 +1,8 @@
 <div align="center">
 
-# SHUXIN TAN
-
-`[ SYSTEM ONLINE ]` · `SHUXIN.OS v1.0`
+![SHUXIN.OS — Shuxin Tan | AI · Backend · Infrastructure](./assets/shuxin-banner.svg)
 
 **Software Engineer | AI · Backend · Infrastructure**
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=600&lines=Turning+ideas+into+reality.;Always+learning.+Always+building.;From+systems+to+intelligent+applications.)](https://github.com/clairelovesadventure)
 
 </div>
 
