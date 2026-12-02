@@ -16,6 +16,10 @@ Software engineer with a foundation in systems programming, full-stack integrati
 
 ## `> cat flagship_project.md`
 
+<p align="center">
+<a href="https://github.com/zaperfish/ft_transcendence"><img src="assets/project-camaraderie.svg" width="100%" alt="Camaraderie — simplified team architecture and personal contributions" /></a>
+</p>
+
 ### [Camaraderie — ft_transcendence](https://github.com/zaperfish/ft_transcendence)
 
 **Flagship · Five-person team project · 42 Berlin**
@@ -30,12 +34,23 @@ A containerized community event platform with secure authentication, event-scope
 
 ## `> ls research_and_experiments/`
 
+<p align="center">
+<a href="https://github.com/clairelovesadventure/EraseProof"><img src="assets/project-eraseproof.svg" width="49%" alt="EraseProof — security research MVP" /></a>
+<a href="https://github.com/Kopfdreher/Battle-Of-Tech-Schools"><img src="assets/project-battle.svg" width="49%" alt="Battle of Tech Schools — hackathon prototype" /></a>
+</p>
+
 | Project | Focus |
 | --- | --- |
 | [EraseProof](https://github.com/clairelovesadventure/EraseProof) | Security research MVP investigating deleted-record resurrection during backup restoration, with independent verification and policy-based restore validation. |
 | [Battle of Tech Schools](https://github.com/Kopfdreher/Battle-Of-Tech-Schools) | Collaborative hackathon prototype integrating Next.js, Supabase, Prisma and n8n evaluation workflows. |
 
 ## `> tree systems/`
+
+<p align="center">
+<a href="https://github.com/tsilva42/ft_irc"><img src="assets/project-irc.svg" width="32%" alt="ft_irc — C++ networking" /></a>
+<a href="https://github.com/clairelovesadventure/minishell"><img src="assets/project-shell.svg" width="32%" alt="minishell — C Unix shell" /></a>
+<a href="https://github.com/giuliagalizoni/cub3d"><img src="assets/project-cub.svg" width="32%" alt="cub3D — C raycasting" /></a>
+</p>
 
 - [ft_irc](https://github.com/tsilva42/ft_irc) — C++ IRC server, non-blocking socket I/O and protocol parsing.
 - [minishell](https://github.com/clairelovesadventure/minishell) — Unix shell implementation in C.
