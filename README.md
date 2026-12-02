@@ -1,6 +1,6 @@
 <div align="center">
 
-![SHUXIN.OS — Shuxin Tan | AI · Backend · Infrastructure](./assets/shuxin-banner.svg)
+![SHUXIN.OS — Shuxin Tan | AI · Backend · Infrastructure](./assets/banner-minimal.svg)
 
 </div>
 
