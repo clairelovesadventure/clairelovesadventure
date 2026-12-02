@@ -1,8 +1,31 @@
-<div align="center">
+![Shuxin Tan — AI / Backend / Infrastructure](./assets/banner-minimal.svg)
 
-![SHUXIN.OS — Shuxin Tan | AI · Backend · Infrastructure](./assets/banner-minimal.svg)
+![About: systems programming, full-stack integration and applied AI](./assets/unified-about.svg)
 
-</div>
+[![Camaraderie / ft_transcendence — Five-person team project · 42 Berlin Real-time community events, secure authentication and observability. My work: account lifecycle, frontend/backend integration, authentication, reusable UI, responsive themes and privacy documentation. Next.js · Go · PostgreSQL · Docker · Grafana](./assets/unified-camaraderie.svg)](https://github.com/zaperfish/ft_transcendence)
+
+[![EraseProof — Investigating deleted-record resurrection during backup restoration. Independent verification and policy-based restore validation. Research prototype — not a production erasure guarantee. Python · SQLite · pytest](./assets/unified-eraseproof.svg)](https://github.com/clairelovesadventure/EraseProof)
+
+[![Battle of Tech Schools — Collaborative tenant application review prototype. Rapid prototyping and automated evaluation workflows. Next.js · Supabase · Prisma · n8n](./assets/unified-battle.svg)](https://github.com/Kopfdreher/Battle-Of-Tech-Schools)
+
+![Systems engineering](./assets/unified-systems.svg)
+
+[![ft_irc — C++ IRC server](./assets/unified-irc.svg)](https://github.com/tsilva42/ft_irc)
+
+[![minishell — Unix shell in C](./assets/unified-shell.svg)](https://github.com/clairelovesadventure/minishell)
+
+[![cub3D — C raycasting engine](./assets/unified-cub.svg)](https://github.com/giuliagalizoni/cub3d)
+
+![Technical toolkit — see text version below](./assets/unified-toolkit.svg)
+
+![Experience — AI evaluation, engineering at 42 Berlin, applied deep learning](./assets/unified-experience.svg)
+
+![Always learning. Always building.](./assets/unified-footer.svg)
+
+[LinkedIn](https://www.linkedin.com/in/shuxin-tan-8372b8310) · [GitHub](https://github.com/clairelovesadventure)
+
+<details>
+<summary>Text version · Project details and technical toolkit</summary>
 
 ## About
 
@@ -64,3 +87,5 @@ A containerized community event platform with secure authentication, event-scope
 *Always learning. Always building.*
 
 </div>
+
+</details>
