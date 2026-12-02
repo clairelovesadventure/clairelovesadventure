@@ -1,37 +1,20 @@
-![Shuxin Tan — AI / Backend / Infrastructure](./assets/banner-minimal.svg)
+<div align="center">
 
-![About: systems programming, full-stack integration and applied AI](./assets/unified-about.svg)
+# SHUXIN TAN
 
-[![Camaraderie / ft_transcendence — Five-person team project · 42 Berlin Real-time community events, secure authentication and observability. My work: account lifecycle, frontend/backend integration, authentication, reusable UI, responsive themes and privacy documentation. Next.js · Go · PostgreSQL · Docker · Grafana](./assets/unified-camaraderie.svg)](https://github.com/zaperfish/ft_transcendence)
+`[ SYSTEM ONLINE ]` · `SHUXIN.OS v1.0`
 
-[![EraseProof — Investigating deleted-record resurrection during backup restoration. Independent verification and policy-based restore validation. Research prototype — not a production erasure guarantee. Python · SQLite · pytest](./assets/unified-eraseproof.svg)](https://github.com/clairelovesadventure/EraseProof)
+**Software Engineer | AI · Backend · Infrastructure**
 
-[![Battle of Tech Schools — Collaborative tenant application review prototype. Rapid prototyping and automated evaluation workflows. Next.js · Supabase · Prisma · n8n](./assets/unified-battle.svg)](https://github.com/Kopfdreher/Battle-Of-Tech-Schools)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=600&lines=Turning+ideas+into+reality.;Always+learning.+Always+building.;From+systems+to+intelligent+applications.)](https://github.com/clairelovesadventure)
 
-![Systems engineering](./assets/unified-systems.svg)
+</div>
 
-[![ft_irc — C++ IRC server](./assets/unified-irc.svg)](https://github.com/tsilva42/ft_irc)
-
-[![minishell — Unix shell in C](./assets/unified-shell.svg)](https://github.com/clairelovesadventure/minishell)
-
-[![cub3D — C raycasting engine](./assets/unified-cub.svg)](https://github.com/giuliagalizoni/cub3d)
-
-![Technical toolkit — see text version below](./assets/unified-toolkit.svg)
-
-![Experience — AI evaluation, engineering at 42 Berlin, applied deep learning](./assets/unified-experience.svg)
-
-![Always learning. Always building.](./assets/unified-footer.svg)
-
-[LinkedIn](https://www.linkedin.com/in/shuxin-tan-8372b8310) · [GitHub](https://github.com/clairelovesadventure)
-
-<details>
-<summary>Text version · Project details and technical toolkit</summary>
-
-## About
+## `> whoami`
 
 Software engineer with a foundation in systems programming, full-stack integration and applied AI. Interested in building intelligent, reliable and secure software systems.
 
-## Featured project
+## `> cat flagship_project.md`
 
 ### [Camaraderie — ft_transcendence](https://github.com/zaperfish/ft_transcendence)
 
@@ -45,19 +28,25 @@ A containerized community event platform with secure authentication, event-scope
 
 [Explore the architecture and individual contributions](https://github.com/zaperfish/ft_transcendence#individual-contributions)
 
-## Research & experiments
+## `> ls research_and_experiments/`
 
-**[EraseProof](https://github.com/clairelovesadventure/EraseProof)** — Research MVP investigating deleted-record resurrection during backup restoration, with independent verification and policy-based restore validation. Not a production erasure guarantee.
+| Project | Focus |
+| --- | --- |
+| [EraseProof](https://github.com/clairelovesadventure/EraseProof) | Security research MVP investigating deleted-record resurrection during backup restoration, with independent verification and policy-based restore validation. |
+| [Battle of Tech Schools](https://github.com/Kopfdreher/Battle-Of-Tech-Schools) | Collaborative hackathon prototype integrating Next.js, Supabase, Prisma and n8n evaluation workflows. |
 
-**[Battle of Tech Schools](https://github.com/Kopfdreher/Battle-Of-Tech-Schools)** — Collaborative hackathon prototype integrating Next.js, Supabase, Prisma and n8n evaluation workflows.
-
-## Systems engineering
+## `> tree systems/`
 
 - [ft_irc](https://github.com/tsilva42/ft_irc) — C++ IRC server, non-blocking socket I/O and protocol parsing.
 - [minishell](https://github.com/clairelovesadventure/minishell) — Unix shell implementation in C.
 - [cub3D](https://github.com/giuliagalizoni/cub3d) — C raycasting engine and real-time rendering.
 
-## Technical toolkit
+## `> ls tech_stack/`
+
+<img src="assets/tech-stack.svg" alt="Technical toolkit: C, C++, Python, TypeScript, Go, REST APIs, WebSockets, PostgreSQL, SQLite, Linux, Git, Docker, AWS, CI/CD, Caddy, Prometheus, Grafana, LLM evaluation, RLHF, prompt engineering, deep learning, LSTM, Next.js, React, Tailwind CSS, OOP, design patterns, TDD, unit testing, pytest" width="100%" />
+
+<details>
+<summary>Technical toolkit — text version</summary>
 
 | Area | Technologies & concepts |
 | --- | --- |
@@ -70,13 +59,16 @@ A containerized community event platform with secure authentication, event-scope
 
 *Includes technologies encountered in collaborative projects, research and coursework.*
 
-## Experience
+
+</details>
+
+## `> cat experience.log`
 
 - **AI:** Coding assistant evaluation, code quality review and RLHF feedback.
 - **Engineering:** Project-based software engineering at 42 Berlin.
 - **Research:** Applied deep learning and quantitative analysis.
 
-## Connect
+## `> ./connect.sh`
 
 [LinkedIn](https://www.linkedin.com/in/shuxin-tan-8372b8310) · [GitHub](https://github.com/clairelovesadventure)
 
@@ -84,8 +76,8 @@ A containerized community event platform with secure authentication, event-scope
 
 <div align="center">
 
-*Always learning. Always building.*
+`Always learning. Always building.`
+
+`[ SYSTEM ONLINE ]`
 
 </div>
-
-</details>
